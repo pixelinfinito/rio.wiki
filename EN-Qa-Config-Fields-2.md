@@ -1,0 +1,23 @@
+[Start](EN-Start) · [English](EN-Qa-Config-Fields-2) · [Português (Brasil)](PT-BR-Qa-Config-Fields-2)
+
+# QA environment fields 2
+
+Use these exact keys with the [profile guide](EN-Profiles) or [QA guide](EN-Qa). See [Modules](EN-Modules) for complete schema tables and semantic rules. `*` marks required fields. Commands and keys are intentionally untranslated.
+
+```text
+rules.ignore_console: array; minItems=0; uniqueItems=true
+rules.ignore_console[]: string
+evidence: object; extra=false
+evidence.video: boolean
+evidence.retention_days: integer; minimum=1
+seed: object; extra=false
+seed.manifest: string; pattern="^(?!/)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$"; minLength=1
+seed.migrations: array; minItems=0; uniqueItems=true
+seed.migrations[]: string
+seed.max_size: value; oneOf=[{"type":"integer","minimum":1},{"type":"string","pattern":"^[1-9][0-9]* ?(B|KiB|MiB|GiB)$"}]
+seed.fallback_rebuild: boolean
+seed.cache_version: value; oneOf=[{"type":"string","minLength":1},{"type":"integer","minimum":0}]
+```
+
+---
+Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
