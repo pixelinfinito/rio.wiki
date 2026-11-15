@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Github) · [Português (Brasil)](PT-BR-Github)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Github)
 
 # Review pull requests with your team
 
@@ -11,6 +11,8 @@ On this page:
 - [Troubleshooting](#troubleshooting)
 - [Next steps](#next-steps)
 - [Screenshots](#screenshots)
+
+**Automatic reviews:** after setup, the GitHub App reviews eligible PR opening/push events. **On demand from your terminal:** run `rio review --pr 123` to review a specific PR. Both use the endpoint and the repository’s publication policy.
 
 ## Outcome
 
@@ -48,11 +50,10 @@ Inspect `report.publication` for reason/counts/URLs. Exit 5 means publication fa
 
 ## Screenshots
 
-The current preview fixture still labels `never` as “check run only”; the endpoint actually posts neither comments nor checks for that policy. Follow the policy behavior above.
 
 ![Review what will be published before confirming.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p2-publish-preview.png)
 
-Review what will be published before confirming. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p2-publish-preview.txt).
+Review what will be published before confirming. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p2-publish-preview.txt).
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Installation) · [Português (Brasil)](PT-BR-Installation)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Installation) · **Português (Brasil)**
 
 # Instale, atualize e remova o Rio
 
@@ -64,11 +64,11 @@ Remova com `sh install.sh --uninstall` ou `.\install.ps1 -Uninstall`; a configur
 
 ![Confira versão, plataforma e commit instalados.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-version.png)
 
-Confira versão, plataforma e commit instalados. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-version.txt).
+Confira versão, plataforma e commit instalados. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-version.txt).
 
 ![A ajuda inicial lista os fluxos disponíveis.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-help.png)
 
-A ajuda inicial lista os fluxos disponíveis. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-help.txt).
+A ajuda inicial lista os fluxos disponíveis. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-help.txt).
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

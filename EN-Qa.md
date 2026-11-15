@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Qa) · [Português (Brasil)](PT-BR-Qa)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Qa)
 
 # Your first browser QA run
 
@@ -47,7 +47,7 @@ browser:
   color_schemes: [light, dark]
 ```
 
-Use the complete [sample application](https://github.com/pixelinfinito/rio/blob/c773cde4e53c931250ee6fd115db2f0f331bb662/tests/fixtures/qa-sample/README.md) to learn seed/service fixtures. Write `REVIEW.md` with user goals and intentional design choices. Then, from the application repository:
+Use the complete [sample application](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/tests/fixtures/qa-sample/README.md) to learn seed/service fixtures. Write `REVIEW.md` with user goals and intentional design choices. Then, from the application repository:
 
 ```sh
 rio qa validate
@@ -78,13 +78,16 @@ Validate before startup. Check image availability, app readiness and model authe
 
 ![Select journeys and inspect their dependencies.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q1-journeys.png)
 
-Select journeys and inspect their dependencies. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q1-journeys.txt).
+Select journeys and inspect their dependencies. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q1-journeys.txt).
 
 ![Follow outcomes by viewport and color scheme.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q2-matrix-live.png)
 
-Follow outcomes by viewport and color scheme. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q2-matrix-live.txt).
+Follow outcomes by viewport and color scheme. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q2-matrix-live.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>All command options</summary>
 
 ## Command reference
 
@@ -110,7 +113,7 @@ Follow outcomes by viewport and color scheme. Demo data; captured from the curre
 
 | Argument | Meaning | Default / choices |
 | --- | --- | --- |
-| `--force` | Explicitly rebuild seed or replace validated journeys, depending on command. | `false` |
+| `--force` | Replace existing committed journeys after validating the generated batch; does not accept a launch contract. | `false` |
 | `--accept-contract` | Accept the reviewed proposed QA launch contract. | `false` |
 | `--help` | Show command syntax and supported options. | `—` |
 ### `rio qa validate`
@@ -127,7 +130,7 @@ Follow outcomes by viewport and color scheme. Demo data; captured from the curre
 
 | Argument | Meaning | Default / choices |
 | --- | --- | --- |
-| `<name>` | Resource name or journey name, depending on command. | `—` |
+| `<name>` | Journey name to inspect; omit it to show the resolved QA environment. | `—` |
 | `--help` | Show command syntax and supported options. | `—` |
 ### `rio qa rules`
 
@@ -135,7 +138,9 @@ Follow outcomes by viewport and color scheme. Demo data; captured from the curre
 | --- | --- | --- |
 | `--help` | Show command syntax and supported options. | `—` |
 
+</details>
+
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

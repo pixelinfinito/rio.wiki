@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Hosting) · [Português (Brasil)](PT-BR-Hosting)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Hosting) · **Português (Brasil)**
 
 # Adicione revisão por IA: conecte ou implante
 
@@ -12,6 +12,8 @@ Nesta página:
 - [Próximos passos](#próximos-passos)
 - [Capturas de tela](#capturas-de-tela)
 - [Referência de comandos](#referência-de-comandos)
+
+Hospede o backend do Rio na sua conta Cloudflare ou conecte ao endpoint da equipe para acrescentar revisores de IA e verificação independente às revisões pela CLI. As [verificações locais](PT-BR-Review) funcionam sem essa configuração.
 
 ## Objetivo
 
@@ -38,16 +40,16 @@ rio review --profile rio/openrouter --preset standard
 
 A configuração seleciona conta, nome, runner e provedor; depois cria Worker, Workflows, D1, R2, fila, AI Gateway e Sandbox opcional. O Worker é embutido: não exige checkout/npm/compilação Wrangler. `--no-tui` usa perguntas no terminal.
 
-Use `rio deploy --dry-run` para inspecionar o plano offline sem alterações. `rio init --runner self-hosted --account ACCOUNT_ID` seleciona um runner Docker operado por você. Configure o host pareado de `rio-runner` com endpoint e segredo próprio do runner; a [referência de implantação](https://github.com/pixelinfinito/rio/blob/c773cde4e53c931250ee6fd115db2f0f331bb662/docs/cloudflare.md#self-hosted-runner) contém o contrato exato de execução. Mantenha versões pareadas de runner, CLI e Worker.
+Use `rio deploy --dry-run` para inspecionar o plano offline sem alterações. `rio init --runner self-hosted --account ACCOUNT_ID` seleciona um runner Docker operado por você. Configure o host pareado de `rio-runner` com endpoint e segredo próprio do runner; a [referência de implantação](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/docs/cloudflare.md#self-hosted-runner) contém o contrato exato de execução. Mantenha versões pareadas de runner, CLI e Worker.
 
 ### Inicie um runner próprio
 
-Em um host Linux confiável com Docker, obtenha o código da versão correspondente do Rio e forneça `RIO_RUNNER_SECRET` (o `RUNNER_SECRET` do endpoint) pelo ambiente privado. Execute:
+Em um host Linux confiável com Docker, obtenha o código da versão correspondente do Rio e forneça `RIO_RUNNER_SECRET` (o `RUNNER_SECRET` do endpoint) pelo ambiente privado. A tag `local` abaixo identifica a imagem compilada desse código; não é uma versão distribuída. Execute:
 
 ```sh
-docker build -f worker/Dockerfile -t rio-runner:0.3.0 .
+docker build -f worker/Dockerfile -t rio-runner:local .
 RIO_ENDPOINT_URL=https://rio.YOUR-SUBDOMAIN.workers.dev \
-  cargo run --locked -p rio-runner -- serve --image rio-runner:0.3.0
+  cargo run --locked -p rio-runner -- serve --image rio-runner:local
 ```
 
 Mantenha o processo de consulta ativo com seu gerenciador de serviços. Não monte o socket Docker, workspace do host ou credenciais nos contêineres de análise. O host Docker é confiável; dedique-o à execução de código de projetos não confiáveis.
@@ -71,13 +73,16 @@ Confira perfil/conta do cf e serviços habilitados. Erros de Docker no Sandbox p
 
 ![Escolha implantação ou conexão a endpoint existente.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i1-choose-mode.png)
 
-Escolha implantação ou conexão a endpoint existente. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i1-choose-mode.txt).
+Escolha implantação ou conexão a endpoint existente. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i1-choose-mode.txt).
 
 ![A implantação mostra etapa atual e alterações de recursos.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i3-deploying.png)
 
-A implantação mostra etapa atual e alterações de recursos. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i3-deploying.txt).
+A implantação mostra etapa atual e alterações de recursos. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i3-deploying.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>Todas as opções dos comandos</summary>
 
 ## Referência de comandos
 
@@ -90,10 +95,10 @@ A implantação mostra etapa atual e alterações de recursos. Dados demonstrati
 | `--github-app` | Registra o GitHub App após implantação. | `false` |
 | `--github-org` | Registra o App sob esta organização. | `—` |
 | `--replace-private-key` | Lê PEM do GitHub App e atualiza o segredo no endpoint. | `—` |
-| `--no-tui` | Usa saída contínua ou perguntas no terminal em vez da TUI. | `false` |
+| `--no-tui` | Usa perguntas no terminal em vez da tela interativa de configuração. | `false` |
 | `--from` | Reutiliza escolhas de um arquivo pessoal de configuração. | `—` |
 | `--account` | ID da conta Cloudflare para implantação. | `—` |
-| `--name` | Nome de recurso ou jornada, conforme o comando. | `—` |
+| `--name` | Prefixo de nomes dos recursos Cloudflare desta implantação. | `—` |
 | `--cf-profile` | Seleciona o perfil de autenticação cf. | `—` |
 | `--runner` | Escolhe Cloudflare Sandbox ou execução em runner próprio. | `sandbox, self-hosted` |
 | `--runner-image` | Usa esta imagem pareada do runner. | `—` |
@@ -113,7 +118,7 @@ A implantação mostra etapa atual e alterações de recursos. Dados demonstrati
 | --- | --- | --- |
 | `--from` | Reutiliza escolhas de um arquivo pessoal de configuração. | `—` |
 | `--account` | ID da conta Cloudflare para implantação. | `—` |
-| `--name` | Nome de recurso ou jornada, conforme o comando. | `—` |
+| `--name` | Prefixo de nomes dos recursos Cloudflare desta implantação. | `—` |
 | `--cf-profile` | Seleciona o perfil de autenticação cf. | `—` |
 | `--runner` | Escolhe Cloudflare Sandbox ou execução em runner próprio. | `sandbox, self-hosted` |
 | `--runner-image` | Usa esta imagem pareada do runner. | `—` |
@@ -128,7 +133,9 @@ A implantação mostra etapa atual e alterações de recursos. Dados demonstrati
 | `--no-council` | Pula configuração opcional do conselho. | `false` |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
 
+</details>
+
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

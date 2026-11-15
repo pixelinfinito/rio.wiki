@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Profiles) · [Português (Brasil)](PT-BR-Profiles)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Profiles) · **Português (Brasil)**
 
 # Ajuste verificações com perfis
 
@@ -91,9 +91,12 @@ Módulos desconhecidos, ciclos em `extends` ou `needs` e opções inválidas imp
 
 ![Examine o perfil base resolvido antes de substituir etapas.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-profile.png)
 
-Examine o perfil base resolvido antes de substituir etapas. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-profile.txt).
+Examine o perfil base resolvido antes de substituir etapas. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-profile.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>Todas as opções dos comandos</summary>
 
 ## Referência de comandos
 
@@ -111,17 +114,19 @@ Examine o perfil base resolvido antes de substituir etapas. Dados demonstrativos
 
 | Argumento | Significado | Padrão / valores |
 | --- | --- | --- |
-| `<reference>` | Nome/caminho do perfil; validate sem argumento usa o padrão. | `—` |
+| `<reference>` | Nome do perfil ou caminho YAML a inspecionar. | `—` |
 | `--raw` | Mostra perfil original sem resolver herança. | `false` |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
 ### `rio profile validate`
 
 | Argumento | Significado | Padrão / valores |
 | --- | --- | --- |
-| `<reference>` | Nome/caminho do perfil; validate sem argumento usa o padrão. | `—` |
+| `<reference>` | Nome do perfil ou caminho YAML a validar; omita para validar o perfil padrão. | `—` |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
+
+</details>
 
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

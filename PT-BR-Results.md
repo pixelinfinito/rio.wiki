@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Results) · [Português (Brasil)](PT-BR-Results)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Results) · **Português (Brasil)**
 
 # Entenda achados e relatórios
 
@@ -47,4 +47,4 @@ Nenhum achado com verificações falhas/ignoradas significa informação incompl
 [Ajuste a política](PT-BR-Profiles), [use relatórios em CI](PT-BR-Ci) ou [responda aos achados](PT-BR-Feedback).
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Profile-Fields-1) · [Português (Brasil)](PT-BR-Profile-Fields-1)
+[Início](PT-BR-Start) · [Referência](PT-BR-Reference) · [English](EN-Profile-Fields-1) · **Português (Brasil)**
 
 # Campos de perfil 1
 
@@ -63,4 +63,4 @@ posture: enum; enum=["critical-only","balanced","thorough"]; default="balanced"
 ```
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

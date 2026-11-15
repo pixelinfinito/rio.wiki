@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Tui) · [Português (Brasil)](PT-BR-Tui)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Tui)
 
 # Use the interactive terminal
 
@@ -54,19 +54,19 @@ Use `rio review --no-tui` or `RIO_TUI=0` for streaming. Use `--ascii`/`RIO_ASCII
 
 ![Choose the change set and profile.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-00-start.png)
 
-Choose the change set and profile. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-00-start.txt).
+Choose the change set and profile. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-00-start.txt).
 
 ![Follow live checks and model progress.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-01-live-review.png)
 
-Follow live checks and model progress. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-01-live-review.txt).
+Follow live checks and model progress. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-01-live-review.txt).
 
 ![Connect each finding to its hunk and evidence.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-02-findings.png)
 
-Connect each finding to its hunk and evidence. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-02-findings.txt).
+Connect each finding to its hunk and evidence. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-02-findings.txt).
 
 ![Choose a report export format.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-05-summary-export.png)
 
-Choose a report export format. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-05-summary-export.txt).
+Choose a report export format. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-05-summary-export.txt).
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

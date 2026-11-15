@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Results) · [Português (Brasil)](PT-BR-Results)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Results)
 
 # Understand findings and reports
 
@@ -47,4 +47,4 @@ Zero findings plus failed/skipped checks means incomplete information. Read each
 [Change policy](EN-Profiles), [use reports in CI](EN-Ci), or [respond to findings](EN-Feedback).
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

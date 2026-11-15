@@ -1,13 +1,13 @@
-[Start](EN-Start) · [English](EN-Maintenance) · [Português (Brasil)](PT-BR-Maintenance)
+[Home](EN-Start) · [Reference](EN-Reference) · **English** · [Português (Brasil)](PT-BR-Maintenance)
 
 # Maintain and publish the documentation
 
-The main Rio repository owns these pages; the Wiki is generated output. Update both languages and the compact English agent topic when behavior changes. Never edit generated command/schema tables by hand.
+The main Rio repository owns these pages; the Wiki is generated output. Home uses the authored English `start.md`; its Portuguese counterpart is `pt-BR/start.md`. Both go through the same translation and asset checks. Sidebar labels and destinations live in the manifest. Update both languages and the compact English agent topic when behavior changes. Never edit generated command/schema tables by hand.
 
 ## Local workflow
 
 1. Edit `docs/wiki/en/TOPIC.md`, `docs/wiki/pt-BR/TOPIC.md` and `docs/agent/TOPIC.md` as applicable. Keep commands/keys unchanged across translations.
-2. Update `docs/documentation-manifest.json`: source paths, coverage, related topics, screenshots and availability. Public command options need entries in `docs/argument-descriptions.json` in both languages.
+2. Update `docs/documentation-manifest.json`: source paths, coverage, related topics, screenshots and availability. Public command options need entries in `docs/argument-descriptions.json` in both languages. Use `COMMAND ARGUMENT_ID` keys when a flag has different meanings in different commands.
 3. Install development tools: `python3 -m venv .venv`; `.venv/bin/pip install -r scripts/requirements-docs.txt`. These are never runtime dependencies of Rio.
 4. Export parser facts: `RIO_DOCS_INVENTORY="$PWD/docs/command-inventory.json" cargo test -p rio-cli --bin rio docs_inventory::export_documentation_inventory -- --ignored`.
 5. Run `.venv/bin/python scripts/documentation_schemas.py`, then `python3 scripts/documentation.py generate`.
@@ -38,7 +38,7 @@ After publishing, verify Home, both language indexes, sidebar, switches, anchors
 
 [Return to Reference](EN-Reference).
 
-[Authoring templates](https://github.com/pixelinfinito/rio/blob/c773cde4e53c931250ee6fd115db2f0f331bb662/docs/templates/guide-en.md): paired guides/references and compact agent template live in `docs/templates/`. Configure `RIO_WIKI_TOKEN` for the manual **Publish Wiki** workflow; publish a pushed, reviewed source commit. Release checks run embedded-doc smoke tests from installed artifacts.
+[Authoring templates](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/docs/templates/guide-en.md): paired guides/references and compact agent template live in `docs/templates/`. Configure `RIO_WIKI_TOKEN` for the manual **Publish Wiki** workflow; publish a pushed, reviewed source commit. Release checks run embedded-doc smoke tests from installed artifacts.
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

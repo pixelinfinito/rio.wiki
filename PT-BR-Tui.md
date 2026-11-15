@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Tui) · [Português (Brasil)](PT-BR-Tui)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Tui) · **Português (Brasil)**
 
 # Use o terminal interativo
 
@@ -54,19 +54,19 @@ Use `rio review --no-tui` ou `RIO_TUI=0` para saída contínua. Use `--ascii`/`R
 
 ![Escolha a seleção e o perfil.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-00-start.png)
 
-Escolha a seleção e o perfil. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-00-start.txt).
+Escolha a seleção e o perfil. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-00-start.txt).
 
 ![Acompanhe verificações e modelos.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-01-live-review.png)
 
-Acompanhe verificações e modelos. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-01-live-review.txt).
+Acompanhe verificações e modelos. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-01-live-review.txt).
 
 ![Relacione cada achado ao trecho e à evidência.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-02-findings.png)
 
-Relacione cada achado ao trecho e à evidência. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-02-findings.txt).
+Relacione cada achado ao trecho e à evidência. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-02-findings.txt).
 
 ![Escolha um formato de exportação.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-05-summary-export.png)
 
-Escolha um formato de exportação. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-05-summary-export.txt).
+Escolha um formato de exportação. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-05-summary-export.txt).
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

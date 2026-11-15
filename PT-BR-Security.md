@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Security) · [Português (Brasil)](PT-BR-Security)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Security) · **Português (Brasil)**
 
 # Revise segurança com evidências
 
@@ -39,7 +39,7 @@ Confira habilitação da etapa, rota de modelo, catálogo e dependências de ver
 
 ![Leia rastreamento e evidências do conselho juntos.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p1-security-council.png)
 
-Leia rastreamento e evidências do conselho juntos. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p1-security-council.txt).
+Leia rastreamento e evidências do conselho juntos. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p1-security-council.txt).
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

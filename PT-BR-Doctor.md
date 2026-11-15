@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Doctor) · [Português (Brasil)](PT-BR-Doctor)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Doctor) · **Português (Brasil)**
 
 # Diagnostique ferramentas e preparação
 
@@ -57,9 +57,12 @@ Confiar nas dependências não supera uma divergência conhecida. Diagnósticos 
 
 ![Leia avisos de preparação antes de interpretar a revisão.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-doctor.png)
 
-Leia avisos de preparação antes de interpretar a revisão. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-doctor.txt).
+Leia avisos de preparação antes de interpretar a revisão. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-doctor.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>Todas as opções dos comandos</summary>
 
 ## Referência de comandos
 
@@ -69,12 +72,14 @@ Leia avisos de preparação antes de interpretar a revisão. Dados demonstrativo
 | --- | --- | --- |
 | `--rotate` | Rotaciona o segredo do webhook do GitHub App; altera dados. | `false` |
 | `--all-roots` | Inspeciona todas as raízes, inclusive não alteradas. | `false` |
-| `--staged` | Seleciona somente o índice contra HEAD; conflita com --base. | `false` |
-| `--base` | Compara HEAD confirmado com a base comum desta referência. | `—` |
+| `--staged` | Seleciona somente alterações preparadas (staged) contra HEAD; conflita com --base. | `false` |
+| `--base` | Compara os commits do HEAD com a base comum desta referência. | `—` |
 | `--format` | Escolhe formato de saída; valores suportados são listados. | `terminal, json` |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
+
+</details>
 
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

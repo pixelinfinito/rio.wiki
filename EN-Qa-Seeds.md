@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Qa-Seeds) · [Português (Brasil)](PT-BR-Qa-Seeds)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Qa-Seeds)
 
 # Prepare synthetic data and service fixtures
 
@@ -49,6 +49,9 @@ Use `app.test` for app/service-double HTTP URLs. Blocked hosts, TLS pinning and 
 
 <!-- commands:start -->
 
+<details>
+<summary>All command options</summary>
+
 ## Command reference
 
 ### `rio qa fixtures`
@@ -70,7 +73,7 @@ Use `app.test` for app/service-double HTTP URLs. Blocked hosts, TLS pinning and 
 
 | Argument | Meaning | Default / choices |
 | --- | --- | --- |
-| `--force` | Explicitly rebuild seed or replace validated journeys, depending on command. | `false` |
+| `--force` | Rebuild and validate seed snapshots even when a matching cached seed exists. | `false` |
 | `--help` | Show command syntax and supported options. | `—` |
 ### `rio qa seed export`
 
@@ -91,7 +94,9 @@ Use `app.test` for app/service-double HTTP URLs. Blocked hosts, TLS pinning and 
 | `--image` | Inspect this provisioned app image for seed status. | `—` |
 | `--help` | Show command syntax and supported options. | `—` |
 
+</details>
+
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

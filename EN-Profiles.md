@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Profiles) · [Português (Brasil)](PT-BR-Profiles)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Profiles)
 
 # Adjust checks with profiles
 
@@ -91,9 +91,12 @@ Unknown modules, cycles in `extends` or `needs`, and unknown options fail valida
 
 ![Inspect the resolved base profile before overriding steps.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-profile.png)
 
-Inspect the resolved base profile before overriding steps. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-profile.txt).
+Inspect the resolved base profile before overriding steps. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-profile.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>All command options</summary>
 
 ## Command reference
 
@@ -111,17 +114,19 @@ Inspect the resolved base profile before overriding steps. Demo data; captured f
 
 | Argument | Meaning | Default / choices |
 | --- | --- | --- |
-| `<reference>` | Profile name/path; omitted validate uses the default profile. | `—` |
+| `<reference>` | Profile name or YAML path to inspect. | `—` |
 | `--raw` | Print authored profile without resolving inheritance. | `false` |
 | `--help` | Show command syntax and supported options. | `—` |
 ### `rio profile validate`
 
 | Argument | Meaning | Default / choices |
 | --- | --- | --- |
-| `<reference>` | Profile name/path; omitted validate uses the default profile. | `—` |
+| `<reference>` | Profile name or YAML path to validate; omit to validate the default profile. | `—` |
 | `--help` | Show command syntax and supported options. | `—` |
+
+</details>
 
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

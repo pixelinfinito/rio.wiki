@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Suppressions) · [Português (Brasil)](PT-BR-Suppressions)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Suppressions)
 
 # Apply or decline suppression proposals
 
@@ -50,9 +50,12 @@ Proposal IDs differ from finding IDs. Usage/configuration/validation failures ge
 
 ![Inspect proposal evidence before changing the profile.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p4-suppression-proposals.png)
 
-Inspect proposal evidence before changing the profile. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p4-suppression-proposals.txt).
+Inspect proposal evidence before changing the profile. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p4-suppression-proposals.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>All command options</summary>
 
 ## Command reference
 
@@ -72,18 +75,20 @@ Inspect proposal evidence before changing the profile. Demo data; captured from 
 
 | Argument | Meaning | Default / choices |
 | --- | --- | --- |
-| `<id>` | Finding prefix (at least 8 characters) or proposal ID, as appropriate. | `—` |
+| `<id>` | Suppression proposal ID to inspect and apply. | `—` |
 | `--yes` | Apply a suppression proposal without the confirmation prompt. | `false` |
 | `--help` | Show command syntax and supported options. | `—` |
 ### `rio suppressions decline`
 
 | Argument | Meaning | Default / choices |
 | --- | --- | --- |
-| `<id>` | Finding prefix (at least 8 characters) or proposal ID, as appropriate. | `—` |
-| `--note` | Attach an explanation to feedback or proposal rejection. | `—` |
+| `<id>` | Suppression proposal ID to decline with an explanation. | `—` |
+| `--note` | Explanation for declining this suppression proposal. | `—` |
 | `--help` | Show command syntax and supported options. | `—` |
+
+</details>
 
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

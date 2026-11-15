@@ -1,6 +1,16 @@
-[Início](PT-BR-Start) · [English](EN-Qa-Journeys) · [Português (Brasil)](PT-BR-Qa-Journeys)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Qa-Journeys) · **Português (Brasil)**
 
 # Mantenha jornadas e orientações dos responsáveis
+
+Nesta página:
+
+- [Objetivo](#objetivo)
+- [Pré-requisitos](#pré-requisitos)
+- [Passos](#passos)
+- [Resultados esperados](#resultados-esperados)
+- [Solução de problemas](#solução-de-problemas)
+- [Próximos passos](#próximos-passos)
+- [Referência de comandos](#referência-de-comandos)
 
 ## Objetivo
 
@@ -52,6 +62,9 @@ Ciclo de dependências ou divergência de viewports é erro de contrato, não fa
 
 <!-- commands:start -->
 
+<details>
+<summary>Todas as opções dos comandos</summary>
+
 ## Referência de comandos
 
 ### `rio qa sync`
@@ -59,11 +72,13 @@ Ciclo de dependências ou divergência de viewports é erro de contrato, não fa
 | Argumento | Significado | Padrão / valores |
 | --- | --- | --- |
 | `--check` | Informa cobertura desatualizada sem gravar propostas. | `false` |
-| `--staged` | Seleciona somente o índice contra HEAD; conflita com --base. | `false` |
-| `--base` | Compara HEAD confirmado com a base comum desta referência. | `—` |
+| `--staged` | Seleciona somente alterações preparadas (staged) contra HEAD; conflita com --base. | `false` |
+| `--base` | Compara os commits do HEAD com a base comum desta referência. | `—` |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
+
+</details>
 
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

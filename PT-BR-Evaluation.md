@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Evaluation) · [Português (Brasil)](PT-BR-Evaluation)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Evaluation) · **Português (Brasil)**
 
 # Avalie o Rio com casos rotulados
 
@@ -21,7 +21,7 @@ Substitua URLs em importações reais e leia primeiro as opções encaminhadas. 
 
 ## Resultados esperados
 
-O Rio chama scripts Python isolados e propaga sua saída. Ferramenta ausente retorna 2 com instruções; falha ao iniciar Python retorna 3. Resultados usam os destinos selecionados pela ferramenta. A [referência de avaliação](https://github.com/pixelinfinito/rio/blob/c773cde4e53c931250ee6fd115db2f0f331bb662/eval/README.md) explica conjuntos e interpretação.
+O Rio chama scripts Python isolados e propaga sua saída. Ferramenta ausente retorna 2 com instruções; falha ao iniciar Python retorna 3. Resultados usam os destinos selecionados pela ferramenta. A [referência de avaliação](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/eval/README.md) explica conjuntos e interpretação.
 
 ## Solução de problemas
 
@@ -32,6 +32,9 @@ Executável fora do código precisa de `RIO_EVAL_DIR`; diretório homônimo sem 
 [Interprete evidências](PT-BR-Results) e [mantenha a documentação](PT-BR-Maintenance) quando o comportamento mudar.
 
 <!-- commands:start -->
+
+<details>
+<summary>Todas as opções dos comandos</summary>
 
 ## Referência de comandos
 
@@ -50,12 +53,14 @@ Executável fora do código precisa de `RIO_EVAL_DIR`; diretório homônimo sem 
 
 | Argumento | Significado | Padrão / valores |
 | --- | --- | --- |
-| `<pr>` | Número do PR na revisão ou URL do incidente na avaliação. | `—` |
+| `<pr>` | URL do pull request do incidente a importar para o conjunto de avaliação. | `—` |
 | `<fix_pr>` | URL do pull request que corrigiu o incidente. | `—` |
 | `<args>` | Encaminha argumentos restantes à ferramenta de avaliação. | `—` |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
 
+</details>
+
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

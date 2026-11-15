@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Evaluation) · [Português (Brasil)](PT-BR-Evaluation)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Evaluation)
 
 # Evaluate Rio with labeled cases
 
@@ -21,7 +21,7 @@ Replace URLs for actual imports and read the forwarded harness options first. No
 
 ## Expected results
 
-Rio delegates to isolated Python scripts and propagates their exit status. Missing harness exits 2 with setup guidance; inability to start Python exits 3. Outputs belong to the harness's selected destinations. The [evaluation reference](https://github.com/pixelinfinito/rio/blob/c773cde4e53c931250ee6fd115db2f0f331bb662/eval/README.md) explains datasets and interpretation.
+Rio delegates to isolated Python scripts and propagates their exit status. Missing harness exits 2 with setup guidance; inability to start Python exits 3. Outputs belong to the harness's selected destinations. The [evaluation reference](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/eval/README.md) explains datasets and interpretation.
 
 ## Troubleshooting
 
@@ -32,6 +32,9 @@ A binary installed outside the Rio source needs `RIO_EVAL_DIR`; a similarly name
 [Interpret report evidence](EN-Results) and [maintain documentation](EN-Maintenance) when behavior changes.
 
 <!-- commands:start -->
+
+<details>
+<summary>All command options</summary>
 
 ## Command reference
 
@@ -50,12 +53,14 @@ A binary installed outside the Rio source needs `RIO_EVAL_DIR`; a similarly name
 
 | Argument | Meaning | Default / choices |
 | --- | --- | --- |
-| `<pr>` | Pull request number for review, or incident PR URL in eval. | `—` |
+| `<pr>` | URL of the incident pull request to import into the evaluation corpus. | `—` |
 | `<fix_pr>` | URL of the pull request that fixed the incident. | `—` |
 | `<args>` | Forward remaining arguments to the evaluation harness. | `—` |
 | `--help` | Show command syntax and supported options. | `—` |
 
+</details>
+
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

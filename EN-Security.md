@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Security) · [Português (Brasil)](PT-BR-Security)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Security)
 
 # Review security with evidence
 
@@ -39,7 +39,7 @@ Check profile enablement, model route, catalog ID and verification dependencies.
 
 ![Read the trace and council evidence together.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p1-security-council.png)
 
-Read the trace and council evidence together. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p1-security-council.txt).
+Read the trace and council evidence together. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p1-security-council.txt).
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

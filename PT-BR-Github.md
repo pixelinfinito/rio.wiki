@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Github) · [Português (Brasil)](PT-BR-Github)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Github) · **Português (Brasil)**
 
 # Revise pull requests com a equipe
 
@@ -11,6 +11,8 @@ Nesta página:
 - [Solução de problemas](#solução-de-problemas)
 - [Próximos passos](#próximos-passos)
 - [Capturas de tela](#capturas-de-tela)
+
+**Revisões automáticas:** após a configuração, o GitHub App revisa eventos elegíveis de abertura/push de PRs. **Sob demanda pelo terminal:** execute `rio review --pr 123` para revisar um PR específico. Ambos usam o endpoint e a política de publicação do repositório.
 
 ## Objetivo
 
@@ -48,11 +50,10 @@ Inspecione `report.publication` para motivo/contagens/URLs. Saída 5 significa f
 
 ## Capturas de tela
 
-A fixture atual da prévia ainda descreve `never` como “check run only”; o endpoint não publica comentários nem verificações nessa política. Siga o comportamento explicado acima.
 
 ![Examine o que será publicado antes de confirmar.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p2-publish-preview.png)
 
-Examine o que será publicado antes de confirmar. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p2-publish-preview.txt).
+Examine o que será publicado antes de confirmar. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p2-publish-preview.txt).
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

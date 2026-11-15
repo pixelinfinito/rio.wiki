@@ -1,48 +1,65 @@
-[Início](PT-BR-Start) · [English](EN-Start) · [Português (Brasil)](PT-BR-Start)
+[English](EN-Start) · **Português (Brasil)**
 
-# Comece com o Rio
+# Rio — revisão de código no seu terminal
 
-Nesta página:
+Revise suas alterações **antes do merge**, no lugar onde você já trabalha. O Rio verifica edições ainda não commitadas, arquivos preparados (staged), branches e pull requests do GitHub. Ele reúne verificações de tipos, lint, testes e segurança do projeto em uma revisão, para você ver o que executou, o que falhou e quais linhas precisam de atenção.
 
-- [Escolha sua primeira tarefa](#escolha-sua-primeira-tarefa)
-- [O que executa em cada lugar?](#o-que-executa-em-cada-lugar)
-- [Sistemas suportados e estado atual](#sistemas-suportados-e-estado-atual)
-- [Entenda os termos](#entenda-os-termos)
+**Comece localmente com `rio review`.** As verificações locais não exigem conta na nuvem nem chave de API. Adicione revisão por IA quando quiser revisores de modelos e verificação independente.
 
-O Rio revisa alterações do Git e explica possíveis problemas com evidências. Ele executa verificações de tipos, linters, testes para cobertura do código alterado, detecção de segredos e análise de dependências na sua máquina. Com um endpoint próprio, acrescenta revisão por IA, verificação independente, integração com PRs. QA no navegador usa seus próprios pré-requisitos de Docker e modelo.
+![Interface de terminal do Rio com achados, código alterado, resultados das verificações e votos de verificadores independentes.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-02-findings.png)
 
-## Escolha sua primeira tarefa
+*Revisão de uma branch com IA hospedada habilitada: examine um achado, seu código e as evidências. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-02-findings.txt). A interface é em inglês.*
 
-- [Revisar minhas alterações locais](PT-BR-Review): o caminho mais curto; não exige conta na nuvem.
-- [Adicionar revisão por IA](PT-BR-Hosting): conecte um endpoint existente ou implante um na sua conta.
-- [Revisar um pull request com a equipe](PT-BR-Github): instale o GitHub App e escolha a política de publicação.
-- [Testar uma aplicação no navegador](PT-BR-Qa): configure dados sintéticos e jornadas de usuários.
-- [Ajustar o que o Rio verifica](PT-BR-Profiles): altere cobertura, exclusões, regras de falha e limites.
+## Comece com uma revisão local
 
-Máquina nova? Comece pela [instalação](PT-BR-Installation). Algo falhou? Consulte [Solução de problemas](PT-BR-Troubleshooting). Encontre todos os guias em [Guias](PT-BR-Guides) e os comandos e ajustes exatos em [Referência](PT-BR-Reference).
+[Instale o Rio](PT-BR-Installation), abra um projeto Git e instale as dependências desse projeto. Execute:
 
-## O que executa em cada lugar?
+```sh
+rio doctor     # Confira quais ferramentas estão prontas
+rio review     # Revise suas alterações locais
+```
 
-| Recurso | CLI local | Endpoint configurado |
+O Rio abre a interface interativa quando o terminal oferece suporte. Use `rio review --no-tui` para saída simples ou `rio review --format json` para scripts e agentes. Também há exportação em Markdown (`--format md`) e SARIF (`--format sarif`).
+
+Leia as verificações junto com os achados: ferramentas ausentes ou verificações ignoradas indicam uma revisão incompleta. [Siga a primeira revisão passo a passo →](PT-BR-Review)
+
+## Escolha o que revisar
+
+| Suas alterações | Comando | O que você precisa |
 | --- | --- | --- |
-| Tipos, lint, segredos, cobertura e grafo | Sim, com ferramentas e dependências do projeto | Runner isolado; dependências ausentes podem impedir verificações |
-| Auditoria de vulnerabilidades | Acesso de rede ao OSV; registros em cache | Pode ser ignorada quando a análise não tem rede |
-| Hipóteses de IA e verificação independente | Adiadas sem endpoint | Rotas de modelos e limites configurados |
-| Comentários em PRs, histórico e propostas de supressão | Exigem endpoint | GitHub App e política adequada |
-| QA no navegador | Exige Docker, ambiente e autenticação do modelo | Verificação hospedada e transporte de evidências |
-| Documentação para agentes | Sempre offline, sem exigir repositório | Desnecessário |
+| Edições não commitadas, incluindo arquivos preparados e novos não ignorados | `rio review` | Projeto Git e suas ferramentas |
+| Apenas arquivos preparados (staged) | `rio review --staged` | Alterações adicionadas ao índice |
+| Commits da branch desde a separação de `origin/main` | `rio review --base origin/main` | Referência base e histórico disponíveis localmente |
+| Um pull request do GitHub | `rio review --pr 123` | [Endpoint e GitHub App configurados](PT-BR-Github) |
+| Jornadas de usuários em uma aplicação web | `rio qa` | [Ambiente de QA configurado](PT-BR-Qa) |
 
-`--offline` impede as requisições do próprio Rio. Ele **não** isola ferramentas e testes do projeto da rede. [Privacidade e cache](PT-BR-Cache) explica o fluxo de dados.
+![Tela inicial do Rio com revisão da árvore de trabalho, alterações preparadas e branch, prontidão das ferramentas e comando equivalente.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-00-start.png)
 
-## Sistemas suportados e estado atual
+*Escolha as alterações e o perfil antes de começar. Dados demonstrativos; as versões exibidas são valores da fixture · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-00-start.txt).*
 
-Os alvos de distribuição incluem Linux (musl), macOS e Windows em x64/arm64. TypeScript, Python e Rust têm adaptadores integrados. QA no navegador exige um host Docker com controle de firewall; a existência do executável Windows não garante qualquer configuração de host para QA. Veja os pré-requisitos de cada guia.
+## Três formas de usar o Rio
 
-Estas páginas descrevem a revisão de código indicada no rodapé. Os registros de aceitação existentes não comprovam aprovação para uma versão estável; a avaliação A/B ao vivo do conselho ainda está pendente. Implementação no código, disponibilidade de uma versão publicada e qualidade validada são coisas distintas. Confira `rio --version`; a [documentação embutida](PT-BR-Docs) corresponde ao executável instalado.
+| Fluxo | O que oferece | Preparação |
+| --- | --- | --- |
+| **Revisão local de código** | Verificação de tipos, lint, cobertura de testes das linhas alteradas, busca de segredos, auditoria de dependências e grafo de impacto | Rio e ferramentas do projeto. TypeScript, Python e Rust têm adaptadores integrados. A auditoria de dependências usa a rede. [Primeira revisão](PT-BR-Review) |
+| **Revisão por IA** | Modelos apontam problemas; verificadores independentes avaliam as evidências. Acrescenta revisão de PRs e colaboração em equipe. | Endpoint na sua conta Cloudflare (ou da equipe), runner e credenciais de modelos. [Conecte ou implante](PT-BR-Hosting) |
+| **QA no navegador** | Jornadas em diferentes tamanhos de tela e temas, com evidências funcionais, de acessibilidade e UX | Host Linux com Docker e controle de firewall, imagem de QA, acesso a modelo e contratos da aplicação/fixtures. [Configure o QA](PT-BR-Qa) |
 
-## Entenda os termos
+Sem endpoint, as etapas de revisão por IA ficam **adiadas**; as verificações locais disponíveis continuam executando. QA no navegador tem requisitos próprios de modelo e ambiente. `--offline` interrompe requisições do Rio; não isola testes ou ferramentas do projeto da rede. [Dados e privacidade](PT-BR-Cache)
 
-Um **perfil** define a política da revisão, um **endpoint** é o coordenador hospedado, um **achado** é um problema apontado e a **evidência** expressa como ele foi demonstrado. O [Glossário](PT-BR-Glossary) explica os demais termos.
+## Encontre o próximo passo
+
+- **Entenda um resultado:** [Achados e códigos de saída](PT-BR-Results) · [Controles do terminal](PT-BR-Tui)
+- **Ajuste a revisão:** [Perfis e verificações](PT-BR-Profiles) · [Limites de modelos](PT-BR-Budgets)
+- **Trabalhe com a equipe:** [Pull requests](PT-BR-Github) · [CI e análise de código](PT-BR-Ci)
+- **Encontre ajuda:** [Solução de problemas](PT-BR-Troubleshooting) · [Todos os guias](PT-BR-Guides) · [Referência de comandos e configurações](PT-BR-Reference)
+- **Use um agente de código:** `rio docs` oferece ajuda compacta, offline e compatível com o executável instalado. [Documentação para agentes](PT-BR-Docs)
+
+## Disponibilidade
+
+O Rio tem alvos para Linux, macOS e Windows em x64/arm64. Veja na instalação as versões disponíveis ou como compilar o código. Estas páginas descrevem a versão do código no rodapé; uma versão distribuída pode ser diferente.
+
+O Rio ainda é pré-1.0, e a avaliação de qualidade registrada não está concluída. Use os achados como apoio à revisão e examine as evidências. [Detalhes da avaliação](PT-BR-Evaluation)
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Hosting) · [Português (Brasil)](PT-BR-Hosting)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Hosting)
 
 # Add AI review: connect or deploy
 
@@ -12,6 +12,8 @@ On this page:
 - [Next steps](#next-steps)
 - [Screenshots](#screenshots)
 - [Command reference](#command-reference)
+
+Host Rio’s backend in your own Cloudflare account, or connect to your team’s endpoint, to add AI reviewers and independent verification to CLI reviews. [Local checks](EN-Review) work without this setup.
 
 ## Outcome
 
@@ -38,16 +40,16 @@ rio review --profile rio/openrouter --preset standard
 
 Setup selects account, name, runner and provider, then provisions the paired Worker, Workflows, D1, R2, queue, AI Gateway and optional Sandbox. It embeds the Worker: no source checkout/npm/Wrangler build is needed. `--no-tui` selects terminal prompts.
 
-Use `rio deploy --dry-run` to inspect the offline plan without mutation. `rio init --runner self-hosted --account ACCOUNT_ID` chooses a Docker runner you operate. Configure that paired `rio-runner` host with endpoint and its separate runner secret; the [deployment reference](https://github.com/pixelinfinito/rio/blob/c773cde4e53c931250ee6fd115db2f0f331bb662/docs/cloudflare.md#self-hosted-runner) contains the exact launch contract. Keep runner and CLI/Worker versions paired.
+Use `rio deploy --dry-run` to inspect the offline plan without mutation. `rio init --runner self-hosted --account ACCOUNT_ID` chooses a Docker runner you operate. Configure that paired `rio-runner` host with endpoint and its separate runner secret; the [deployment reference](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/docs/cloudflare.md#self-hosted-runner) contains the exact launch contract. Keep runner and CLI/Worker versions paired.
 
 ### Start a self-hosted runner
 
-On a trusted Linux Docker host, check out the matching Rio source and supply `RIO_RUNNER_SECRET` (the endpoint’s `RUNNER_SECRET`) through a private environment. Then run:
+On a trusted Linux Docker host, check out the matching Rio source and supply `RIO_RUNNER_SECRET` (the endpoint’s `RUNNER_SECRET`) through a private environment. The `local` tag below names the image you build from that checkout; it is not a release version. Then run:
 
 ```sh
-docker build -f worker/Dockerfile -t rio-runner:0.3.0 .
+docker build -f worker/Dockerfile -t rio-runner:local .
 RIO_ENDPOINT_URL=https://rio.YOUR-SUBDOMAIN.workers.dev \
-  cargo run --locked -p rio-runner -- serve --image rio-runner:0.3.0
+  cargo run --locked -p rio-runner -- serve --image rio-runner:local
 ```
 
 Keep this polling process running under your service manager. Do not mount the Docker socket, host workspace or credentials into analysis containers. The Docker host is trusted; dedicate it to running untrusted project code.
@@ -71,13 +73,16 @@ Check cf profile/account and enabled services for deployment errors. Docker erro
 
 ![Choose deployment or connection to an existing endpoint.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i1-choose-mode.png)
 
-Choose deployment or connection to an existing endpoint. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i1-choose-mode.txt).
+Choose deployment or connection to an existing endpoint. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i1-choose-mode.txt).
 
 ![Deployment exposes its current step and resource changes.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i3-deploying.png)
 
-Deployment exposes its current step and resource changes. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i3-deploying.txt).
+Deployment exposes its current step and resource changes. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/init-i3-deploying.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>All command options</summary>
 
 ## Command reference
 
@@ -90,10 +95,10 @@ Deployment exposes its current step and resource changes. Demo data; captured fr
 | `--github-app` | Register the GitHub App after deployment. | `false` |
 | `--github-org` | Own the registered App under this organization. | `—` |
 | `--replace-private-key` | Read a downloaded GitHub App PEM and update its endpoint secret. | `—` |
-| `--no-tui` | Use streaming output or terminal prompts instead of the TUI. | `false` |
+| `--no-tui` | Use terminal setup prompts instead of the interactive setup screen. | `false` |
 | `--from` | Replay deployment choices from a saved user config file. | `—` |
 | `--account` | Cloudflare account ID for deployment. | `—` |
-| `--name` | Resource name or journey name, depending on command. | `—` |
+| `--name` | Cloudflare resource-name prefix for this deployment. | `—` |
 | `--cf-profile` | Select the cf authentication profile. | `—` |
 | `--runner` | Choose Cloudflare Sandbox or self-hosted execution. | `sandbox, self-hosted` |
 | `--runner-image` | Use this paired runner image. | `—` |
@@ -113,7 +118,7 @@ Deployment exposes its current step and resource changes. Demo data; captured fr
 | --- | --- | --- |
 | `--from` | Replay deployment choices from a saved user config file. | `—` |
 | `--account` | Cloudflare account ID for deployment. | `—` |
-| `--name` | Resource name or journey name, depending on command. | `—` |
+| `--name` | Cloudflare resource-name prefix for this deployment. | `—` |
 | `--cf-profile` | Select the cf authentication profile. | `—` |
 | `--runner` | Choose Cloudflare Sandbox or self-hosted execution. | `sandbox, self-hosted` |
 | `--runner-image` | Use this paired runner image. | `—` |
@@ -128,7 +133,9 @@ Deployment exposes its current step and resource changes. Demo data; captured fr
 | `--no-council` | Skip optional council setup. | `false` |
 | `--help` | Show command syntax and supported options. | `—` |
 
+</details>
+
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

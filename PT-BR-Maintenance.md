@@ -1,6 +1,8 @@
-[Início](PT-BR-Start) · [English](EN-Maintenance) · [Português (Brasil)](PT-BR-Maintenance)
+[Início](PT-BR-Start) · [Referência](PT-BR-Reference) · [English](EN-Maintenance) · **Português (Brasil)**
 
 # Mantenha e publique a documentação
+
+Home usa o `start.md` em inglês; a página correspondente é `pt-BR/start.md`. Ambas passam pelas verificações de tradução e imagens. Rótulos e destinos da barra lateral ficam no manifesto. Em `docs/argument-descriptions.json`, use chaves `COMANDO ID_ARGUMENTO` quando uma opção tem significados diferentes entre comandos.
 
 O repositório principal do Rio é a origem destas páginas; a Wiki é uma saída gerada. Atualize os dois idiomas e o tópico compacto em inglês quando o comportamento mudar. Não edite tabelas geradas de comandos/schemas manualmente.
 
@@ -38,7 +40,7 @@ Depois, verifique Home, índices dos dois idiomas, barra lateral, trocas de idio
 
 [Volte à Referência](PT-BR-Reference).
 
-[Modelos de autoria](https://github.com/pixelinfinito/rio/blob/c773cde4e53c931250ee6fd115db2f0f331bb662/docs/templates/guide-pt-BR.md): guias/referências nos dois idiomas e modelo compacto para agentes ficam em `docs/templates/`. Configure `RIO_WIKI_TOKEN` para o workflow manual **Publish Wiki**; publique um commit revisado e enviado ao repositório. A validação de releases testa a documentação embarcada nos artefatos instalados.
+[Modelos de autoria](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/docs/templates/guide-pt-BR.md): guias/referências nos dois idiomas e modelo compacto para agentes ficam em `docs/templates/`. Configure `RIO_WIKI_TOKEN` para o workflow manual **Publish Wiki**; publique um commit revisado e enviado ao repositório. A validação de releases testa a documentação embarcada nos artefatos instalados.
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

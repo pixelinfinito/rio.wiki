@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Review) · [Português (Brasil)](PT-BR-Review)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Review) · **Português (Brasil)**
 
 # Sua primeira revisão local
 
@@ -28,15 +28,20 @@ Revisar uma pequena alteração, entender o que foi verificado e decidir o que c
 3. Execute `rio review --no-tui` para saída contínua ou `rio review` para a [interface interativa](PT-BR-Tui).
 4. Leia os resultados das verificações antes dos achados. Corrija um problema confirmado e execute novamente.
 
-Escolha exatamente uma seleção:
+Escolha uma seleção local ou a revisão hospedada de um PR:
 
 | Comando | O que revisa |
 | --- | --- |
 | `rio review` | Árvore de trabalho, alterações preparadas e arquivos novos não ignorados contra HEAD |
 | `rio review --staged` | Índice contra HEAD; exclui alterações não preparadas |
-| `rio review --base origin/main` | HEAD confirmado contra a base comum; exclui edições locais |
+| `rio review --base origin/main` | Commits do HEAD contra a base comum; exclui edições locais |
+| `rio review --pr 123` | Revisa um PR do GitHub pelo [endpoint e App instalado](PT-BR-Github) |
 
 Para agentes ou CI, use `rio review --format json > report.json`. `--format md` gera Markdown e `--format sarif` gera dados para análise de código. O progresso vai para stderr. `--profile NOME_OU_CAMINHO` escolhe um [perfil](PT-BR-Profiles).
+
+![Selecione alterações da árvore de trabalho, preparadas ou da branch e confira as ferramentas.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-00-start.png)
+
+Escolha as alterações antes de executar. Dados demonstrativos · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-00-start.txt).
 
 ## Resultados esperados
 
@@ -59,9 +64,12 @@ O primeiro Ctrl-C preserva um relatório parcial; o segundo encerra os processos
 
 ![Revisão offline real de alteração documental sintética; etapas de modelos são adiadas.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-review.png)
 
-Revisão offline real de alteração documental sintética; etapas de modelos são adiadas. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-review.txt).
+Revisão offline real de alteração documental sintética; etapas de modelos são adiadas. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-review.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>Todas as opções dos comandos</summary>
 
 ## Referência de comandos
 
@@ -69,8 +77,8 @@ Revisão offline real de alteração documental sintética; etapas de modelos s�
 
 | Argumento | Significado | Padrão / valores |
 | --- | --- | --- |
-| `--staged` | Seleciona somente o índice contra HEAD; conflita com --base. | `false` |
-| `--base` | Compara HEAD confirmado com a base comum desta referência. | `—` |
+| `--staged` | Seleciona somente alterações preparadas (staged) contra HEAD; conflita com --base. | `false` |
+| `--base` | Compara os commits do HEAD com a base comum desta referência. | `—` |
 | `--profile` | Seleciona perfil nomeado ou caminho YAML explícito. | `—` |
 | `--format` | Escolhe formato de saída; valores suportados são listados. | `terminal, json, md, sarif` |
 | `--offline` | Desativa rede do Rio; subprocessos não são isolados da rede. | `false` |
@@ -79,7 +87,7 @@ Revisão offline real de alteração documental sintética; etapas de modelos s�
 | `--no-tui` | Usa saída contínua ou perguntas no terminal em vez da TUI. | `false` |
 | `--show-pre-existing` | Inclui achados preexistentes da base na saída. | `false` |
 | `--show-remembered` | Lista dispensas lembradas separadamente sem mudar política de saída. | `false` |
-| `--pr` | Número do PR na revisão ou URL do incidente na avaliação. | `—` |
+| `--pr` | Número do pull request do GitHub; exige endpoint e GitHub App instalado. | `—` |
 | `--deep` | Usa preset deep; conflita com --preset. | `false` |
 | `--preset` | Seleciona profundidade; exige endpoint online. | `quick, standard, deep` |
 | `--fork` | Marca submissão local hospedada como fork; endpoint valida metadados de PR. | `false` |
@@ -89,7 +97,9 @@ Revisão offline real de alteração documental sintética; etapas de modelos s�
 | `--reset-lineage` | Inicia nova geração da linhagem; exige --since-last. | `false` |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
 
+</details>
+
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

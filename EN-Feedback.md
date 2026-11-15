@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Feedback) · [Português (Brasil)](PT-BR-Feedback)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Feedback)
 
 # Respond to findings and follow history
 
@@ -52,9 +52,12 @@ A short or ambiguous ID must be expanded. An endpoint error does not justify cha
 
 ![Inspect prior responses and finding lifecycle.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p3-finding-history.png)
 
-Inspect prior responses and finding lifecycle. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p3-finding-history.txt).
+Inspect prior responses and finding lifecycle. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p3-finding-history.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>All command options</summary>
 
 ## Command reference
 
@@ -62,9 +65,9 @@ Inspect prior responses and finding lifecycle. Demo data; captured from the curr
 
 | Argument | Meaning | Default / choices |
 | --- | --- | --- |
-| `<id>` | Finding prefix (at least 8 characters) or proposal ID, as appropriate. | `—` |
+| `<id>` | Unambiguous finding ID prefix, at least 8 characters. | `—` |
 | `--dismiss` | Record fixed, wrong, intentional, irrelevant or style feedback. | `—` |
-| `--note` | Attach an explanation to feedback or proposal rejection. | `—` |
+| `--note` | Explanation to attach to finding feedback. | `—` |
 | `--help` | Show command syntax and supported options. | `—` |
 ### `rio findings`
 
@@ -76,7 +79,9 @@ Inspect prior responses and finding lifecycle. Demo data; captured from the curr
 | `--format` | Choose the output format; supported values are listed. | `terminal, json` |
 | `--help` | Show command syntax and supported options. | `—` |
 
+</details>
+
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.

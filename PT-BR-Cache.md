@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Cache) · [Português (Brasil)](PT-BR-Cache)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Cache) · **Português (Brasil)**
 
 # Entenda dados, cache e modo offline
 
@@ -33,4 +33,4 @@ Disco cheio: confira caminho e execuções ativas; ajuste retenção ou remova c
 [Altere ajustes pessoais](PT-BR-Configuration), [gerencie evidências QA](PT-BR-Qa-Evidence) ou [revise localmente](PT-BR-Review).
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

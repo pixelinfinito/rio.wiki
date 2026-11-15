@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Qa) · [Português (Brasil)](PT-BR-Qa)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Qa) · **Português (Brasil)**
 
 # Sua primeira execução de QA no navegador
 
@@ -47,7 +47,7 @@ browser:
   color_schemes: [light, dark]
 ```
 
-Use a [aplicação de exemplo completa](https://github.com/pixelinfinito/rio/blob/c773cde4e53c931250ee6fd115db2f0f331bb662/tests/fixtures/qa-sample/README.md) para aprender dados iniciais e serviços simulados. Escreva `REVIEW.md` com objetivos e escolhas intencionais. Depois, no repositório da aplicação:
+Use a [aplicação de exemplo completa](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/tests/fixtures/qa-sample/README.md) para aprender dados iniciais e serviços simulados. Escreva `REVIEW.md` com objetivos e escolhas intencionais. Depois, no repositório da aplicação:
 
 ```sh
 rio qa validate
@@ -78,13 +78,16 @@ Valide antes de iniciar. Confira imagem, prontidão da aplicação e autenticaç
 
 ![Selecione jornadas e examine dependências.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q1-journeys.png)
 
-Selecione jornadas e examine dependências. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q1-journeys.txt).
+Selecione jornadas e examine dependências. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q1-journeys.txt).
 
 ![Acompanhe resultados por viewport e esquema de cor.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q2-matrix-live.png)
 
-Acompanhe resultados por viewport e esquema de cor. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q2-matrix-live.txt).
+Acompanhe resultados por viewport e esquema de cor. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q2-matrix-live.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>Todas as opções dos comandos</summary>
 
 ## Referência de comandos
 
@@ -92,8 +95,8 @@ Acompanhe resultados por viewport e esquema de cor. Dados demonstrativos; captur
 
 | Argumento | Significado | Padrão / valores |
 | --- | --- | --- |
-| `--staged` | Seleciona somente o índice contra HEAD; conflita com --base. | `false` |
-| `--base` | Compara HEAD confirmado com a base comum desta referência. | `—` |
+| `--staged` | Seleciona somente alterações preparadas (staged) contra HEAD; conflita com --base. | `false` |
+| `--base` | Compara os commits do HEAD com a base comum desta referência. | `—` |
 | `--profile` | Seleciona perfil nomeado ou caminho YAML explícito. | `—` |
 | `--format` | Escolhe formato de saída; valores suportados são listados. | `terminal, json, md, sarif` |
 | `--no-tui` | Usa saída contínua ou perguntas no terminal em vez da TUI. | `false` |
@@ -110,7 +113,7 @@ Acompanhe resultados por viewport e esquema de cor. Dados demonstrativos; captur
 
 | Argumento | Significado | Padrão / valores |
 | --- | --- | --- |
-| `--force` | Reconstrói dados ou substitui jornadas validadas, conforme o comando. | `false` |
+| `--force` | Substitui jornadas versionadas após validar o lote gerado; não aceita contrato de inicialização. | `false` |
 | `--accept-contract` | Aceita o contrato QA proposto e revisado. | `false` |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
 ### `rio qa validate`
@@ -127,7 +130,7 @@ Acompanhe resultados por viewport e esquema de cor. Dados demonstrativos; captur
 
 | Argumento | Significado | Padrão / valores |
 | --- | --- | --- |
-| `<name>` | Nome de recurso ou jornada, conforme o comando. | `—` |
+| `<name>` | Nome da jornada a inspecionar; omita para mostrar o ambiente QA resolvido. | `—` |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
 ### `rio qa rules`
 
@@ -135,7 +138,9 @@ Acompanhe resultados por viewport e esquema de cor. Dados demonstrativos; captur
 | --- | --- | --- |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
 
+</details>
+
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

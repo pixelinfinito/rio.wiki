@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Feedback) · [Português (Brasil)](PT-BR-Feedback)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Feedback) · **Português (Brasil)**
 
 # Responda aos achados e acompanhe o histórico
 
@@ -52,9 +52,12 @@ Amplie um ID curto ou ambíguo. Erro no endpoint não justifica mudar a polític
 
 ![Inspecione respostas anteriores e ciclo do achado.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p3-finding-history.png)
 
-Inspecione respostas anteriores e ciclo do achado. Dados demonstrativos; captura da CLI/renderizador TUI atual. [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p3-finding-history.txt).
+Inspecione respostas anteriores e ciclo do achado. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p3-finding-history.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>Todas as opções dos comandos</summary>
 
 ## Referência de comandos
 
@@ -62,9 +65,9 @@ Inspecione respostas anteriores e ciclo do achado. Dados demonstrativos; captura
 
 | Argumento | Significado | Padrão / valores |
 | --- | --- | --- |
-| `<id>` | Prefixo de achado (mínimo 8 caracteres) ou ID de proposta, conforme o comando. | `—` |
+| `<id>` | Prefixo inequívoco do ID do achado, com no mínimo 8 caracteres. | `—` |
 | `--dismiss` | Registra resposta fixed, wrong, intentional, irrelevant ou style. | `—` |
-| `--note` | Acrescenta explicação ao feedback ou recusa de proposta. | `—` |
+| `--note` | Explicação a anexar à resposta sobre o achado. | `—` |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
 ### `rio findings`
 
@@ -76,7 +79,9 @@ Inspecione respostas anteriores e ciclo do achado. Dados demonstrativos; captura
 | `--format` | Escolhe formato de saída; valores suportados são listados. | `terminal, json` |
 | `--help` | Mostra sintaxe e opções do comando. | `—` |
 
+</details>
+
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

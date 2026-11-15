@@ -1,4 +1,4 @@
-[Início](PT-BR-Start) · [English](EN-Council) · [Português (Brasil)](PT-BR-Council)
+[Início](PT-BR-Start) · [Guias](PT-BR-Guides) · [English](EN-Council) · **Português (Brasil)**
 
 # Use o conselho independente
 
@@ -31,4 +31,4 @@ Membros não configurados/excluídos/expirados precisam permanecer visíveis. Co
 [Defina limites](PT-BR-Budgets) e [interprete evidências](PT-BR-Results).
 
 ---
-Rio `0.1.0` · Fonte `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Descreve esta revisão do código; veja a disponibilidade em Início.
+Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.

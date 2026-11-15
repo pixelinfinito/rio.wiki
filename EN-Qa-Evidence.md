@@ -1,4 +1,4 @@
-[Start](EN-Start) · [English](EN-Qa-Evidence) · [Português (Brasil)](PT-BR-Qa-Evidence)
+[Home](EN-Start) · [Guides](EN-Guides) · **English** · [Português (Brasil)](PT-BR-Qa-Evidence)
 
 # Inspect QA evidence and UX recommendations
 
@@ -46,13 +46,16 @@ To delete hosted evidence deliberately, run `rio qa evidence prune --review REVI
 
 ![Inspect the failing step and available artifacts.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q3-cell-detail.png)
 
-Inspect the failing step and available artifacts. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q3-cell-detail.txt).
+Inspect the failing step and available artifacts. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q3-cell-detail.txt).
 
 ![Separate observed friction from a proposed benefit.](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q4-ux-recommendations.png)
 
-Separate observed friction from a proposed benefit. Demo data; captured from the current CLI/TUI renderer. [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q4-ux-recommendations.txt).
+Separate observed friction from a proposed benefit. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/qa-q4-ux-recommendations.txt).
 
 <!-- commands:start -->
+
+<details>
+<summary>All command options</summary>
 
 ## Command reference
 
@@ -68,7 +71,9 @@ Separate observed friction from a proposed benefit. Demo data; captured from the
 | `--review` | Review ID whose hosted QA evidence will be deleted. | `—` |
 | `--help` | Show command syntax and supported options. | `—` |
 
+</details>
+
 <!-- commands:end -->
 
 ---
-Rio `0.1.0` · Source `c773cde4e53c931250ee6fd115db2f0f331bb662` · docs `287451a683fe`. Describes this source revision; see availability on Start.
+Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
