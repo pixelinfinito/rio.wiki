@@ -76,7 +76,9 @@ Para um perfil hospedado, parta das etapas resolvidas e preserve as etapas de mo
 
 `rio profile show` mostra a herança aplicada e as versões dos módulos fixadas. A validação retorna 0 quando válida e 2 com caminhos YAML nos erros. Ela pode avisar que etapas de modelos serão adiadas localmente sem rejeitar um perfil válido.
 
-`fail_on.incomplete: false` muda a política de saída por análise incompleta; `suppress` aceita caminho/regra/ID exato; `publish` controla never/ask/auto. A postura ajusta evidência/severidade/quantidade dos agentes: critical-only, balanced ou thorough. [Limites](PT-BR-Budgets) controla recursos; a [referência de módulos](PT-BR-Modules) explica opções de etapas. Os campos gerados do schema documentam as chaves suportadas.
+`fail_on.incomplete: false` muda a política de saída por análise incompleta; `suppress` aceita caminho/regra/ID exato; `publish` controla never/ask/auto. A postura ajusta evidência/severidade/quantidade dos agentes: critical-only, balanced ou thorough. `max_defects` (10 em balanced) limita só os achados que o verificador deixou plausíveis: um achado provado ou reproduzido sempre aparece, um plausível que nenhum voto concluído apoiou é retido, e uma alteração revisada em partes ganha metade do limite a mais para cada parte após a primeira. [Limites](PT-BR-Budgets) controla recursos; a [referência de módulos](PT-BR-Modules) explica opções de etapas. Os campos gerados do schema documentam as chaves suportadas.
+
+`rio/prepare` aceita dois tipos de glob de caminho. `exclude` deixa os caminhos fora da alteração revisada, mas ferramentas e verificações ainda podem lê-los. `omit` os remove das duas árvores antes de tudo: não são enviados, compilados nem revisados e não contam para o limite de 1,5 GiB do snapshot. Omita só o que nenhuma verificação usa, como exportações grandes de design (`design/exports/**`); mantenha dependências vendorizadas que uma compilação offline lê.
 
 ## Solução de problemas
 
@@ -129,4 +131,4 @@ Examine o perfil base resolvido antes de substituir etapas. Dados demonstrativos
 <!-- commands:end -->
 
 ---
-Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.
+Documentação para Rio 0.3.0 · [código dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Confira sua versão com `rio --version`. Docs `c99898ba629c`.

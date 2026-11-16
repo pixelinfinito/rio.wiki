@@ -40,7 +40,7 @@ No QA, abra uma célula da matriz para examinar passos e evidências. Localmente
 
 ## Resultados esperados
 
-Ao sair, o terminal é restaurado e um resumo é impresso com o código de saída da revisão. O primeiro Ctrl-C cancela trabalho ativo e mantém resultados parciais; o segundo encerra os processos e retorna 130.
+Ao sair, o terminal é restaurado e um resumo é impresso com o código de saída da revisão. O primeiro Ctrl-C cancela trabalho ativo e mantém resultados parciais; o segundo encerra os processos e retorna 130. Um pedido de término (SIGTERM) fecha a interface como ao sair, parando antes uma revisão em andamento.
 
 ## Solução de problemas
 
@@ -69,4 +69,4 @@ Relacione cada achado ao trecho e à evidência. Dados demonstrativos · renderi
 Escolha um formato de exportação. Dados demonstrativos · renderizador real do Rio · [Transcrição textual](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-05-summary-export.txt).
 
 ---
-Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.
+Documentação para Rio 0.3.0 · [código dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Confira sua versão com `rio --version`. Docs `c99898ba629c`.

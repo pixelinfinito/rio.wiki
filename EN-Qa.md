@@ -47,7 +47,7 @@ browser:
   color_schemes: [light, dark]
 ```
 
-Use the complete [sample application](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/tests/fixtures/qa-sample/README.md) to learn seed/service fixtures. Write `REVIEW.md` with user goals and intentional design choices. Then, from the application repository:
+Use the complete [sample application](https://github.com/pixelinfinito/rio/blob/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa/tests/fixtures/qa-sample/README.md) to learn seed/service fixtures. Write `REVIEW.md` with user goals and intentional design choices. Then, from the application repository:
 
 ```sh
 rio qa validate
@@ -143,4 +143,4 @@ Follow outcomes by viewport and color scheme. Demo data · actual Rio renderer �
 <!-- commands:end -->
 
 ---
-Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
+Written for Rio 0.3.0 · [source dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Check your version with `rio --version`. Docs `c99898ba629c`.

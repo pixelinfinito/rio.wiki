@@ -18,14 +18,14 @@ Install a verifiable binary, confirm which version is running, and know how to c
 
 ## Prerequisites
 
-Linux, macOS or Windows on x64/arm64; network access to GitHub releases. The latest-release URL only works when a suitable release is published. Source builds require the toolchain in `rust-toolchain.toml`.
+Linux, macOS or Windows on x64/arm64; network access to GitHub. Rio has only pre-releases so far; the installer picks the newest stable release, or the newest pre-release while no stable release exists. Source builds require the toolchain in `rust-toolchain.toml`.
 
 ## Steps
 
 On Linux/macOS, download and inspect the installer before running it:
 
 ```sh
-curl -fsSL https://github.com/pixelinfinito/rio/releases/latest/download/install.sh -o install.sh
+curl -fsSL https://raw.githubusercontent.com/pixelinfinito/rio/main/scripts/install.sh -o install.sh
 less install.sh
 sh install.sh
 rio --version
@@ -34,7 +34,7 @@ rio --version
 On Windows PowerShell 5.1 or 7:
 
 ```powershell
-Invoke-WebRequest https://github.com/pixelinfinito/rio/releases/latest/download/install.ps1 -OutFile install.ps1
+Invoke-WebRequest https://raw.githubusercontent.com/pixelinfinito/rio/main/scripts/install.ps1 -OutFile install.ps1
 Get-Content install.ps1
 .\install.ps1
 rio --version
@@ -52,7 +52,7 @@ From a source checkout: install the pinned Rust toolchain, then `cargo install -
 
 ## Troubleshooting
 
-Command not found: check installation directory and PATH. No latest release: choose an existing release tag or build from source; do not infer availability from example version numbers. Checksum mismatch: stop and redownload the archive/checksum pair from the same release.
+Command not found: check installation directory and PATH. No release found: the installer reports that none is published; choose an existing release tag or build from source, and do not infer availability from example version numbers. Checksum mismatch: stop and redownload the archive/checksum pair from the same release.
 
 Remove with `sh install.sh --uninstall` or `.\install.ps1 -Uninstall`; personal configuration is retained. Add `--purge`/`-Purge` only to delete that configuration too. Environment equivalents are `RIO_UNINSTALL=1` and `RIO_PURGE=1`. A source install is removed by `cargo uninstall rio-cli`. Repository caches require separate deliberate cleanup.
 
@@ -71,4 +71,4 @@ Confirm the installed version, target and commit. Demo data · actual Rio render
 Top-level help lists the available workflows. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/cli-help.txt).
 
 ---
-Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
+Written for Rio 0.3.0 · [source dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Check your version with `rio --version`. Docs `c99898ba629c`.

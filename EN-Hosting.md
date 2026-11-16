@@ -40,7 +40,7 @@ rio review --profile rio/openrouter --preset standard
 
 Setup selects account, name, runner and provider, then provisions the paired Worker, Workflows, D1, R2, queue, AI Gateway and optional Sandbox. It embeds the Worker: no source checkout/npm/Wrangler build is needed. `--no-tui` selects terminal prompts.
 
-Use `rio deploy --dry-run` to inspect the offline plan without mutation. `rio init --runner self-hosted --account ACCOUNT_ID` chooses a Docker runner you operate. Configure that paired `rio-runner` host with endpoint and its separate runner secret; the [deployment reference](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/docs/cloudflare.md#self-hosted-runner) contains the exact launch contract. Keep runner and CLI/Worker versions paired.
+Use `rio deploy --dry-run` to inspect the offline plan without mutation. `rio init --runner self-hosted --account ACCOUNT_ID` chooses a Docker runner you operate. Configure that paired `rio-runner` host with endpoint and its separate runner secret; the [deployment reference](https://github.com/pixelinfinito/rio/blob/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa/docs/cloudflare.md#self-hosted-runner) contains the exact launch contract. Keep runner and CLI/Worker versions paired.
 
 ### Start a self-hosted runner
 
@@ -62,7 +62,7 @@ Choices persist under `[deployment]` in user `config.toml`; credentials use the 
 
 Check cf profile/account and enabled services for deployment errors. Docker errors during Sandbox setup concern image transfer; self-hosted setup has a different requirement. A locked/unavailable keychain needs unlocking or an explicitly chosen file store. Rotate provider keys through private environment/secret files, then deploy. `--secrets-file` contains private JSON, not a repository file.
 
-`--default-model` and `--verifier-model` choose model routes. The base profile has no models, so a successful endpoint deployment alone does not make every profile an AI profile. [Providers](EN-Providers) covers custom routes.
+Setup asks which models review and verify: the form has `reviews` and `verifies` fields under the provider, and `--no-tui` asks for the reviewing and the verifying model. Each starts at the provider's default and takes a route as profiles write it (`PROVIDER/MODEL`). In scripted setup, `--default-model` and `--verifier-model` choose them. The choice is written when the personal default profile is first created; an existing `profiles/default.yaml` is never overwritten, so edit its `models` to change them later. The base profile has no models, so a successful endpoint deployment alone does not make every profile an AI profile. [Providers](EN-Providers) covers custom routes.
 
 ## Next steps
 
@@ -138,4 +138,4 @@ Deployment exposes its current step and resource changes. Demo data · actual Ri
 <!-- commands:end -->
 
 ---
-Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
+Written for Rio 0.3.0 · [source dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Check your version with `rio --version`. Docs `c99898ba629c`.

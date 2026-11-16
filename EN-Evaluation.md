@@ -21,7 +21,7 @@ Replace URLs for actual imports and read the forwarded harness options first. No
 
 ## Expected results
 
-Rio delegates to isolated Python scripts and propagates their exit status. Missing harness exits 2 with setup guidance; inability to start Python exits 3. Outputs belong to the harness's selected destinations. The [evaluation reference](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/eval/README.md) explains datasets and interpretation.
+Rio delegates to isolated Python scripts and propagates their exit status. Missing harness exits 2 with setup guidance; inability to start Python exits 3. Outputs belong to the harness's selected destinations. The [evaluation reference](https://github.com/pixelinfinito/rio/blob/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa/eval/README.md) explains datasets and interpretation.
 
 ## Troubleshooting
 
@@ -63,4 +63,4 @@ A binary installed outside the Rio source needs `RIO_EVAL_DIR`; a similarly name
 <!-- commands:end -->
 
 ---
-Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
+Written for Rio 0.3.0 · [source dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Check your version with `rio --version`. Docs `c99898ba629c`.

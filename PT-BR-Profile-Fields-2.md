@@ -5,7 +5,7 @@
 Use estas chaves exatas com o [guia de perfis](PT-BR-Profiles) ou [guia QA](PT-BR-Qa). Veja [Módulos](PT-BR-Modules) para tabelas completas e regras semânticas. `*` marca campos obrigatórios. Comandos e chaves preservam a grafia original.
 
 ```text
-max_defects: integer; default=5; minimum=1
+max_defects: integer; default=10; minimum=1
 rounds: object; default={"cap":3,"diff_only_after":1}; extra=false
 rounds.cap: integer; default=3; minimum=1
 rounds.diff_only_after: integer; default=1; minimum=0
@@ -15,6 +15,7 @@ verify: object; extra=false
 verify.voters: integer; default=3; minimum=1
 verify.quorum: integer; minimum=1
 verify.model: string; minLength=1
+verify.risk_voters: integer; minimum=1
 council: object; extra=false
 council.members: array; minItems=1; maxItems=9
 council.members[].uses: string *; pattern="^rio/[a-z][a-z0-9-]*(@[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.-]+)?)?$"
@@ -32,4 +33,4 @@ council.vendors_allowed[]: string
 ```
 
 ---
-Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.
+Documentação para Rio 0.3.0 · [código dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Confira sua versão com `rio --version`. Docs `c99898ba629c`.

@@ -17,7 +17,7 @@ rio profile show rio/security
 rio review --profile rio/security
 ```
 
-The `rio/security` step is disabled in `rio/base`. Its built-in security profile uses thorough posture and `asvs-5.0`; the step also supports `owasp-top10-2025`. These are catalog IDs, not arbitrary file paths. When customizing a profile's steps, preserve every desired step and verification dependency.
+The `rio/security` step is disabled in `rio/base`. Its built-in security profile uses thorough posture and `asvs-5.0`; the step also supports `owasp-top10-2025`. These are catalog IDs, not arbitrary file paths. Its security agent is declared with `models: [default, second]`: a child profile that defines a `second` model alias gets the change reviewed for security under both, and what both raise is verified once; without it, one review runs under `default`. Pick two vendors for `default` and `second`. When customizing a profile's steps, preserve every desired step and verification dependency.
 
 Read the security section's assessed, unassessed and not-applicable catalog items. A trace explains source, intermediate steps and sink; missing protection is not automatically a reproduced exploit. Severity and evidence answer different questions.
 
@@ -42,4 +42,4 @@ Check profile enablement, model route, catalog ID and verification dependencies.
 Read the trace and council evidence together. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/team-p1-security-council.txt).
 
 ---
-Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
+Written for Rio 0.3.0 · [source dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Check your version with `rio --version`. Docs `c99898ba629c`.

@@ -53,7 +53,7 @@ A saída identifica a seleção, o perfil e a execução, as verificações apro
 
 Índices com conflitos são recusados nas seleções local/preparada. Comparações de branches precisam do histórico da base comum; aprofunde clones rasos. Disponibilize os objetos de clones parciais antes da revisão: o Rio não os busca. Repositórios bare são recusados; submódulos permanecem gitlinks e arquivos LFS permanecem ponteiros. Worktrees vinculadas e checkouts esparsos funcionam com essas limitações.
 
-O primeiro Ctrl-C preserva um relatório parcial; o segundo encerra os processos restantes e retorna 130. Veja [resultados e códigos de saída](PT-BR-Results) antes de tratar toda saída diferente de zero como erro interno.
+O primeiro Ctrl-C preserva um relatório parcial; o segundo encerra os processos restantes e retorna 130. Um pedido de término (SIGTERM, como o enviado por um gerenciador de serviços) conta como Ctrl-C. Em uma revisão no endpoint, a segunda interrupção primeiro espera até 30 segundos para o endpoint aceitar o cancelamento, para que nenhuma revisão continue rodando lá. Veja [resultados e códigos de saída](PT-BR-Results) antes de tratar toda saída diferente de zero como erro interno.
 
 ## Próximos passos
 
@@ -102,4 +102,4 @@ Revisão offline real de alteração documental sintética; etapas de modelos s�
 <!-- commands:end -->
 
 ---
-Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.
+Documentação para Rio 0.3.0 · [código dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Confira sua versão com `rio --version`. Docs `c99898ba629c`.

@@ -38,7 +38,7 @@ After publishing, verify Home, both language indexes, sidebar, switches, anchors
 
 [Return to Reference](EN-Reference).
 
-[Authoring templates](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/docs/templates/guide-en.md): paired guides/references and compact agent template live in `docs/templates/`. Configure `RIO_WIKI_TOKEN` for the manual **Publish Wiki** workflow; publish a pushed, reviewed source commit. Release checks run embedded-doc smoke tests from installed artifacts.
+[Authoring templates](https://github.com/pixelinfinito/rio/blob/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa/docs/templates/guide-en.md): paired guides/references and compact agent template live in `docs/templates/`. Configure `RIO_WIKI_TOKEN` for the manual **Publish Wiki** workflow; publish a pushed, reviewed source commit. Release checks run embedded-doc smoke tests from installed artifacts.
 
 ---
-Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
+Written for Rio 0.3.0 · [source dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Check your version with `rio --version`. Docs `c99898ba629c`.

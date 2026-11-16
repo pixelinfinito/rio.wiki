@@ -62,4 +62,4 @@ Rio targets Linux, macOS, and Windows on x64/arm64. Check the installation guide
 Rio is pre-1.0, and its recorded quality evaluation is not yet complete. Treat findings as help for your review, and inspect the evidence. [Evaluation details](EN-Evaluation)
 
 ---
-Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
+Written for Rio 0.3.0 · [source dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Check your version with `rio --version`. Docs `c99898ba629c`.

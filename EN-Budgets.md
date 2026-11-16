@@ -34,6 +34,8 @@ Save as a profile, run `rio profile validate PATH`, and inspect it with `rio pro
 
 Reports expose usage, cache reads/writes, price provenance and incomplete work. Missing cost data does not mean zero cost. These limits are ceilings, not expected spend. The schema has no `cost_usd` budget field; control time/tokens/agents and inspect measured cost.
 
+`rio/openrouter` allows 12,000,000 tokens and 40 minutes per review in both modes, sized for a large change reviewed in eight parts; most reviews use far less, but the largest can take over half an hour. Its verifier is a different model from its reviewer, so one vote examines each risk (`verify.risk_voters: 1`); a child profile restores the full panel with `risk_voters: 3`, and needs it when one model does both.
+
 Built-in QA sets fast review tokens to 500,000 and per-voter tokens to 60,000; deep uses 1,000,000 and 120,000. Screenshots consume vision tokens. General resolved defaults and explicit profile overrides can differ; use `profile show` for your installed version.
 
 ## Troubleshooting
@@ -45,4 +47,4 @@ If a budget expires, inspect which steps/cells were cancelled before raising it.
 [Choose providers](EN-Providers), [adjust profiles](EN-Profiles), or [inspect council](EN-Council).
 
 ---
-Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
+Written for Rio 0.3.0 · [source dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Check your version with `rio --version`. Docs `c99898ba629c`.

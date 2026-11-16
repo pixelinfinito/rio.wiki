@@ -76,7 +76,9 @@ For a hosted profile, start from its resolved steps and preserve the model/verif
 
 `rio profile show` displays inheritance applied and module versions pinned. Validation exits 0 when valid, 2 on errors with YAML paths. It can warn that model steps will be deferred locally without rejecting a valid profile.
 
-`fail_on.incomplete: false` changes incomplete-analysis exit policy; `suppress` accepts path/rule/exact-finding entries; `publish` controls never/ask/auto. Posture changes agent evidence/severity/caps: critical-only, balanced or thorough. [Budgets](EN-Budgets) limits resources; [module reference](EN-Modules) explains step options. Generated schema fields below/reference cover supported keys.
+`fail_on.incomplete: false` changes incomplete-analysis exit policy; `suppress` accepts path/rule/exact-finding entries; `publish` controls never/ask/auto. Posture changes agent evidence/severity/caps: critical-only, balanced or thorough. `max_defects` (10 under balanced) caps only findings the verifier left plausible: a proved or reproduced finding is always shown, a plausible one no completed vote supported is held back, and a change reviewed in parts gets half the cap again for each part after the first. [Budgets](EN-Budgets) limits resources; [module reference](EN-Modules) explains step options. Generated schema fields below/reference cover supported keys.
+
+`rio/prepare` takes two kinds of path globs. `exclude` keeps matching paths out of the reviewed change, but tools and checks can still read them. `omit` removes them from both trees before anything else: they are not uploaded, built or reviewed, and do not count toward the 1.5 GiB snapshot limit. Omit only what no check needs, such as large design exports (`design/exports/**`); keep vendored dependencies an offline build reads.
 
 ## Troubleshooting
 
@@ -129,4 +131,4 @@ Inspect the resolved base profile before overriding steps. Demo data · actual R
 <!-- commands:end -->
 
 ---
-Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
+Written for Rio 0.3.0 · [source dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Check your version with `rio --version`. Docs `c99898ba629c`.

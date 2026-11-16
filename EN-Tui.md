@@ -40,7 +40,7 @@ For QA, open a matrix cell to inspect steps/evidence. Local `p` pauses the queue
 
 ## Expected results
 
-Leaving the UI restores the terminal and prints a summary with the review exit code. First Ctrl-C cancels running work but keeps partial results; the second exits 130 after stopping processes.
+Leaving the UI restores the terminal and prints a summary with the review exit code. First Ctrl-C cancels running work but keeps partial results; the second exits 130 after stopping processes. A request to terminate (SIGTERM) closes the UI as quitting does, stopping a running review first.
 
 ## Troubleshooting
 
@@ -69,4 +69,4 @@ Connect each finding to its hunk and evidence. Demo data · actual Rio renderer 
 Choose a report export format. Demo data · actual Rio renderer · [Text transcript](https://raw.githubusercontent.com/wiki/pixelinfinito/rio/assets/review-05-summary-export.txt).
 
 ---
-Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
+Written for Rio 0.3.0 · [source dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Check your version with `rio --version`. Docs `c99898ba629c`.

@@ -40,7 +40,7 @@ rio review --profile rio/openrouter --preset standard
 
 A configuração seleciona conta, nome, runner e provedor; depois cria Worker, Workflows, D1, R2, fila, AI Gateway e Sandbox opcional. O Worker é embutido: não exige checkout/npm/compilação Wrangler. `--no-tui` usa perguntas no terminal.
 
-Use `rio deploy --dry-run` para inspecionar o plano offline sem alterações. `rio init --runner self-hosted --account ACCOUNT_ID` seleciona um runner Docker operado por você. Configure o host pareado de `rio-runner` com endpoint e segredo próprio do runner; a [referência de implantação](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/docs/cloudflare.md#self-hosted-runner) contém o contrato exato de execução. Mantenha versões pareadas de runner, CLI e Worker.
+Use `rio deploy --dry-run` para inspecionar o plano offline sem alterações. `rio init --runner self-hosted --account ACCOUNT_ID` seleciona um runner Docker operado por você. Configure o host pareado de `rio-runner` com endpoint e segredo próprio do runner; a [referência de implantação](https://github.com/pixelinfinito/rio/blob/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa/docs/cloudflare.md#self-hosted-runner) contém o contrato exato de execução. Mantenha versões pareadas de runner, CLI e Worker.
 
 ### Inicie um runner próprio
 
@@ -62,7 +62,7 @@ As escolhas ficam em `[deployment]` no `config.toml` pessoal; credenciais usam o
 
 Confira perfil/conta do cf e serviços habilitados. Erros de Docker no Sandbox podem ser de transferência de imagem; runner próprio tem requisitos diferentes. Um chaveiro bloqueado exige desbloqueio ou escolha explícita de arquivos. Rotacione chaves pelo ambiente/arquivo privado e implante novamente. `--secrets-file` contém JSON privado, não um arquivo versionado do projeto.
 
-`--default-model` e `--verifier-model` escolhem rotas. O perfil base não define modelos: implantar o endpoint não transforma todo perfil em perfil de IA. [Provedores](PT-BR-Providers) explica rotas personalizadas.
+A configuração pergunta quais modelos revisam e verificam: o formulário tem os campos `reviews` e `verifies` abaixo do provedor, e `--no-tui` pergunta pelo modelo que revisa e pelo que verifica. Cada um começa no padrão do provedor e aceita uma rota como os perfis a escrevem (`PROVEDOR/MODELO`). Na configuração por script, `--default-model` e `--verifier-model` os escolhem. A escolha é gravada quando o perfil padrão pessoal é criado; um `profiles/default.yaml` existente nunca é sobrescrito, então edite seus `models` para mudá-los depois. O perfil base não define modelos: implantar o endpoint não transforma todo perfil em perfil de IA. [Provedores](PT-BR-Providers) explica rotas personalizadas.
 
 ## Próximos passos
 
@@ -138,4 +138,4 @@ A implantação mostra etapa atual e alterações de recursos. Dados demonstrati
 <!-- commands:end -->
 
 ---
-Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.
+Documentação para Rio 0.3.0 · [código dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Confira sua versão com `rio --version`. Docs `c99898ba629c`.

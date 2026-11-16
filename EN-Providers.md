@@ -12,7 +12,7 @@ An online endpoint and provider credentials. Selected code/evidence can be sent 
 
 ## Steps
 
-Start with `rio profile show rio/openrouter` or `rio profile show rio/anthropic` to inspect model aliases. After supplying the corresponding key during setup, use `rio review --profile rio/openrouter --preset standard`. Inspect the resolved profile: `rio/base` contains no model routes.
+Start with `rio profile show rio/openrouter` or `rio profile show rio/anthropic` to inspect model aliases. After supplying the corresponding key during setup, use `rio review --profile rio/openrouter --preset standard`. Inspect the resolved profile: `rio/base` contains no model routes. `rio/openrouter` reviews with Anthropic Opus 5.5 and verifies with OpenAI GPT-6.1 Sol, and reviews a change longer than one prompt in up to eight parts. Choose other models during [setup](EN-Hosting), or override the `default` and `verifier` aliases under `models` in a child profile.
 
 For a custom endpoint, register it during init:
 
@@ -22,7 +22,7 @@ rio init --custom-provider my-api:openai:https://api.example.invalid/v1 --defaul
 
 Replace the example URL/model with your actual service. The protocol is `openai` or `anthropic`. The key is supplied privately as `AI_GATEWAY_PROVIDER_KEY_MY_API`: uppercase the slug and replace hyphens with underscores. Profile routes use `custom-my-api/MODEL`. `--verifier-model` can choose a separate verification route; a one-voter verifier must resolve to a different model than the default.
 
-AI Gateway `compat/…` routes and configured `dynamic/ROUTE` routes are also supported. Their metadata, optional prices and custom-provider definitions live in `[deployment]`, while keys remain in secret storage. See the generated configuration/reference and [existing gateway examples](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/docs/cloudflare.md#custom-endpoints-through-ai-gateway) for protocol-specific fields.
+AI Gateway `compat/…` routes and configured `dynamic/ROUTE` routes are also supported. Their metadata, optional prices and custom-provider definitions live in `[deployment]`, while keys remain in secret storage. See the generated configuration/reference and [existing gateway examples](https://github.com/pixelinfinito/rio/blob/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa/docs/cloudflare.md#custom-endpoints-through-ai-gateway) for protocol-specific fields.
 
 ## Expected results
 
@@ -39,4 +39,4 @@ Prompt caching is separate from gateway response caching. Deployment keeps gatew
 [Bound model work](EN-Budgets), then [review a small change](EN-Review).
 
 ---
-Written for Rio 0.1.0 · [source 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Check your version with `rio --version`. Docs `f10f49164ba8`.
+Written for Rio 0.3.0 · [source dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Check your version with `rio --version`. Docs `c99898ba629c`.

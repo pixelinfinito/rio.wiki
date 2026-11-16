@@ -2,6 +2,15 @@
 
 # Escolha provedores e rotas de modelos
 
+Nesta página:
+
+- [Objetivo](#objetivo)
+- [Pré-requisitos](#pré-requisitos)
+- [Passos](#passos)
+- [Resultados esperados](#resultados-esperados)
+- [Solução de problemas](#solução-de-problemas)
+- [Próximos passos](#próximos-passos)
+
 ## Objetivo
 
 Usar um provedor suportado, uma API compatível própria ou uma rota configurada no gateway.
@@ -12,7 +21,7 @@ Endpoint online e credenciais do provedor. Trechos de código e evidências pode
 
 ## Passos
 
-Comece por `rio profile show rio/openrouter` ou `rio profile show rio/anthropic` para inspecionar os aliases. Após fornecer a chave correspondente na configuração, use `rio review --profile rio/openrouter --preset standard`. Confira o perfil resolvido: `rio/base` não define rotas de modelos.
+Comece por `rio profile show rio/openrouter` ou `rio profile show rio/anthropic` para inspecionar os aliases. Após fornecer a chave correspondente na configuração, use `rio review --profile rio/openrouter --preset standard`. Confira o perfil resolvido: `rio/base` não define rotas de modelos. `rio/openrouter` revisa com Anthropic Opus 5.5 e verifica com OpenAI GPT-6.1 Sol, e revisa uma alteração maior que um prompt em até oito partes. Escolha outros modelos na [configuração](PT-BR-Hosting) ou substitua os aliases `default` e `verifier` em `models` num perfil filho.
 
 Para um endpoint personalizado, registre-o no init:
 
@@ -22,7 +31,7 @@ rio init --custom-provider my-api:openai:https://api.example.invalid/v1 --defaul
 
 Substitua URL/modelo pelo serviço real. O protocolo é `openai` ou `anthropic`. A chave é fornecida privadamente em `AI_GATEWAY_PROVIDER_KEY_MY_API`: transforme o slug em maiúsculas e troque hífens por sublinhados. O perfil usa `custom-my-api/MODEL`. `--verifier-model` escolhe outra rota para verificação; um verificador de um único votante precisa resolver para modelo diferente do padrão.
 
-Também são suportadas rotas `compat/…` do AI Gateway e `dynamic/ROUTE` configuradas. Metadados, preços opcionais e definições personalizadas ficam em `[deployment]`; chaves permanecem no armazenamento de segredos. Veja a referência gerada e os [exemplos de gateway existentes](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/docs/cloudflare.md#custom-endpoints-through-ai-gateway) para campos específicos de protocolo.
+Também são suportadas rotas `compat/…` do AI Gateway e `dynamic/ROUTE` configuradas. Metadados, preços opcionais e definições personalizadas ficam em `[deployment]`; chaves permanecem no armazenamento de segredos. Veja a referência gerada e os [exemplos de gateway existentes](https://github.com/pixelinfinito/rio/blob/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa/docs/cloudflare.md#custom-endpoints-through-ai-gateway) para campos específicos de protocolo.
 
 ## Resultados esperados
 
@@ -39,4 +48,4 @@ Cache de prompts é diferente de cache de respostas do gateway. A implantação 
 [Limite o trabalho dos modelos](PT-BR-Budgets) e [revise uma pequena alteração](PT-BR-Review).
 
 ---
-Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.
+Documentação para Rio 0.3.0 · [código dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Confira sua versão com `rio --version`. Docs `c99898ba629c`.

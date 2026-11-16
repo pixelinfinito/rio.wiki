@@ -47,7 +47,7 @@ browser:
   color_schemes: [light, dark]
 ```
 
-Use a [aplicação de exemplo completa](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/tests/fixtures/qa-sample/README.md) para aprender dados iniciais e serviços simulados. Escreva `REVIEW.md` com objetivos e escolhas intencionais. Depois, no repositório da aplicação:
+Use a [aplicação de exemplo completa](https://github.com/pixelinfinito/rio/blob/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa/tests/fixtures/qa-sample/README.md) para aprender dados iniciais e serviços simulados. Escreva `REVIEW.md` com objetivos e escolhas intencionais. Depois, no repositório da aplicação:
 
 ```sh
 rio qa validate
@@ -143,4 +143,4 @@ Acompanhe resultados por viewport e esquema de cor. Dados demonstrativos · rend
 <!-- commands:end -->
 
 ---
-Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.
+Documentação para Rio 0.3.0 · [código dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Confira sua versão com `rio --version`. Docs `c99898ba629c`.

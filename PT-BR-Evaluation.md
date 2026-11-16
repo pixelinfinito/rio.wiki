@@ -21,7 +21,7 @@ Substitua URLs em importações reais e leia primeiro as opções encaminhadas. 
 
 ## Resultados esperados
 
-O Rio chama scripts Python isolados e propaga sua saída. Ferramenta ausente retorna 2 com instruções; falha ao iniciar Python retorna 3. Resultados usam os destinos selecionados pela ferramenta. A [referência de avaliação](https://github.com/pixelinfinito/rio/blob/1428a76f4c6557f404d36b9fd5b4748c7a34250f/eval/README.md) explica conjuntos e interpretação.
+O Rio chama scripts Python isolados e propaga sua saída. Ferramenta ausente retorna 2 com instruções; falha ao iniciar Python retorna 3. Resultados usam os destinos selecionados pela ferramenta. A [referência de avaliação](https://github.com/pixelinfinito/rio/blob/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa/eval/README.md) explica conjuntos e interpretação.
 
 ## Solução de problemas
 
@@ -63,4 +63,4 @@ Executável fora do código precisa de `RIO_EVAL_DIR`; diretório homônimo sem 
 <!-- commands:end -->
 
 ---
-Documentação para Rio 0.1.0 · [código 1428a76](https://github.com/pixelinfinito/rio/tree/1428a76f4c6557f404d36b9fd5b4748c7a34250f). Confira sua versão com `rio --version`. Docs `f10f49164ba8`.
+Documentação para Rio 0.3.0 · [código dc04f0b](https://github.com/pixelinfinito/rio/tree/dc04f0b552a99a174b27e565d5ec7cc69e95fcaa). Confira sua versão com `rio --version`. Docs `c99898ba629c`.
